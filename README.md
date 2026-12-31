@@ -111,20 +111,6 @@ TechnoTut Solutions LLP | Jan 2024 – May 2024
 
 ---
 
-## 📊 GitHub Statistics
-
-![Harshitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshiloki&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshiloki&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🔥 GitHub Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=harshiloki&theme=tokyonight&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 📧 Email: harshithalokesh2006@gmail.com
